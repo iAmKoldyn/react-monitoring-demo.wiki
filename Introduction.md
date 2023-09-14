@@ -1,0 +1,1 @@
+This documentation guides you on setting up a monitoring system integrating Prometheus with Grafana and Thanos, ensuring real-time and long-term metrics storage and query capabilities.
